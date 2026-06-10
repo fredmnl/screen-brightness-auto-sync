@@ -1,0 +1,13 @@
+[Unit]
+Description=Sync Samsung External Monitor Brightness with Laptop Backlight
+After=graphical.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/brightness-sync.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical.target
+
